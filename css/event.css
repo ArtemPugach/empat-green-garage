@@ -1,0 +1,121 @@
+
+
+/* Секція заголовок і опис */
+.events {
+  background: #373d20;
+  padding: 64px 0;
+}
+
+.events__title{
+  color: #eff1ed;
+}
+
+.events__desc {
+  font-family: "Fira Code", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 130%;
+  color: #eff1ed;
+}
+
+.events__divider {
+  border: 2px solid #eff1ed;
+  margin-top: 32px;
+  margin-bottom: 64px;
+}
+
+/* Секція меню */
+.events__filters {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.events__filter {
+  border: 1px solid #eff1ed;
+  border-radius: 16px;
+  padding: 16px;
+  background: transparent;
+
+  font-family: "Fira Code", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 130%;
+  color: #eff1ed;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+
+}
+
+.events__filter:hover {
+  background: rgba(242, 243, 238, 0.08);
+}
+
+.events__filter.is-active {
+  background: #bcbd8b;
+  color: #2b2d1f;
+  border: 1px solid #bcbd8b;
+}
+
+/* Секція карток */
+
+.events__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 21px;
+}
+
+.event-card {
+  border-radius: 16px;
+  padding: 32px;
+  background: #eff1ed;
+  color: #2b2d1f;
+}
+
+.event-card__img img {
+  display: block;
+}
+
+.event-card__title {
+  font-family: "Fira Code", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 130%;
+  margin: 16px 0;
+}
+
+.event-card__inf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 16px;
+
+  font-family: "Fira Code", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+
+}
+
+.event-card__date {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.event-card__time {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.event-card__link {
+  font-family: "Fira Code", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 130%;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}

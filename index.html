@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Green Garage</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">        
+            <img src="assets/icons/logo.svg" alt="Логотип" class="header__logo">
+
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="#about">Про компанію</a></li>
+                    <li><a href="#popular-drinks">Популярні напої</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#reviews">Відгуки</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                    <li><a href="event.html">Події</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+380977249762" class="header__phone">(097) 724-97-62</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <div class="two-col">
+                    <div class="hero__content">
+                        <h1 class="hero__title">Можливо, саме сюди 
+        і треба було дійти.</h1>
+                        <p class="hero__quote">
+                            <img src="assets/icons/music.svg" alt="music icon" class="music__icon">
+                            Hot fire, hot weather, hot coffee — I’m better.
+                            <img src="assets/icons/music.svg" alt="music icon" class="music__icon">
+                        </p>
+    
+                        <p class="hero__text">
+                            Кожне місто має свою каву та свої історії. У нас вони звучать тихіше — пахнуть карамеллю, деревом та ранковим світлом. Ми створили простір, де можна перечекати шум, впіймати натхнення або просто посидіти з думками. Тут кава нагадує, що в житті є місця, куди хочеться повертатися.
+                        </p>
+    
+                        <div class="hero__actions">
+                            <img src="assets/icons/Arrow.svg" alt="Arrow icon" class="arrow__icon">
+                            <a href="#" class="hero__btn">Зробити замовлення</a>
+                        </div>
+                    </div>
+
+                    <div class="hero__image">
+                        <img src="assets/img/head-photo.png" alt="Фото кав'ярні">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <div class="two-col">
+                    <div class="about__image">
+                        <img src="assets/img/about-us.png" alt="Фото відвідувачів кав'ярні">
+                    </div>
+                    <div class="about__content">
+                        <h2 class="about__title">Про компанію</h2>
+                        <p class="about__text">Green Garage — локальна кав’ярня в Україні, яка працює з 2016 року. Ми сформували власний ритм і просту, чесну культуру. Готуємо каву на якісному зерні українських обсмажчиків, уважно стежимо за смаком і деталями. Для нас головне — стабільна якість, затишна атмосфера і увага до гостя.</p>
+                        <p class="about__text">Green Garage — місце, куди заходять зранку по дорозі на роботу, вдень — перепочити після справ, а ввечері — за маленькими традиціями. Тут кава доповнює розмови і створює простір, у якому хочеться затриматись.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-drinks" id="popular-drinks">
+            <div class="container">
+                <h2 class="popular-drinks__title">Популярні напої</h2>
+            </div>
+            <div class="popular-drinks__scroller">
+                <article class="drink-card">
+                    <img src="assets/img/pop-drink1.png" alt="Глясе">
+                    <div class="drink-card__inf">
+                        <span class="drink-card__name">Глясе</span>
+                        <span class="drink-card__price">80 грн</span>
+                    </div>
+                </article>
+                <article class="drink-card">
+                    <img src="assets/img/pop-drink2.png" alt="Мока фріо">
+                    <div class="drink-card__inf">
+                        <span class="drink-card__name">Мока фріо</span>
+                        <span class="drink-card__price">95 грн</span>
+                    </div>
+                </article>
+                <article class="drink-card">
+                    <img src="assets/img/pop-drink3.png" alt="Кортадо">
+                    <div class="drink-card__inf">
+                        <span class="drink-card__name">Кортадо</span>
+                        <span class="drink-card__price">80 грн</span>
+                    </div>
+                </article>
+                <article class="drink-card">
+                    <img src="assets/img/pop-drink4.png" alt="Капучино">
+                    <div class="drink-card__inf">
+                        <span class="drink-card__name">Капучино</span>
+                        <span class="drink-card__price">75 грн</span>
+                    </div>
+                </article>
+                <article class="drink-card">
+                    <img src="assets/img/pop-drink5.png" alt="Американо">
+                    <div class="drink-card__inf">
+                        <span class="drink-card__name">Американо</span>
+                        <span class="drink-card__price">65 грн</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="menu" id="menu">
+            <div class="container">
+                <h2 class="menu__title">Меню</h2>
+
+                <div class="menu__tabs">
+                    <button class="menu__tab menu__tab--active" type="button">Гаряча кава</button>
+                    <button class="menu__tab" type="button">Холодна кава</button>
+                    <button class="menu__tab" type="button">Напої без кави</button>
+                    <button class="menu__tab" type="button">Десерти</button>
+                    <button class="menu__tab" type="button">Сезонне</button>
+                </div>
+
+                <div class="menu__grid">
+                    <article class="menu-card">
+                        <div class="menu-card__img">
+                            <img src="assets/img/menu-drink1.png" alt="Капучино">
+                        </div>
+
+                        <h3 class="menu-card__name">Капучино</h3>
+
+                        <p class="menu-card__desc">Еспресо з гарячим молоком і густою молочною піною.</p>
+
+                        <div class="menu-card__inf">
+                            <span class="menu-card__volume">250 мл</span>
+                            <span class="menu-card__price">75 грн</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="menu-card__img">
+                            <img src="assets/img/menu-drink2.png" alt="Еспресо">
+                        </div>
+
+                        <h3 class="menu-card__name">Еспресо</h3>
+
+                        <p class="menu-card__desc">Концентрований еспресо з насиченим чистим смаком.</p>
+
+                        <div class="menu-card__inf">
+                            <span class="menu-card__volume">60 мл</span>
+                            <span class="menu-card__price">55 грн</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card__img">
+                            <img src="assets/img/menu-drink3.png" alt="Лате">
+                        </div>
+
+                        <h3 class="menu-card__name">Лате</h3>
+
+                        <p class="menu-card__desc">Еспресо з великою порцією молока та легкою піною.</p>
+
+                        <div class="menu-card__inf">
+                            <span class="menu-card__volume">350 мл</span>
+                            <span class="menu-card__price">85 грн</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card__img">
+                            <img src="assets/img/menu-drink4.png" alt="Американо">
+                        </div>
+
+                        <h3 class="menu-card__name">Американо</h3>
+
+                        <p class="menu-card__desc">Еспресо, розбавлений гарячою водою.</p>
+
+                        <div class="menu-card__inf">
+                            <span class="menu-card__volume">250 мл</span>
+                            <span class="menu-card__price">65 грн</span>
+                        </div>
+
+                    </article>
+                </div>
+                <button class="menu-card__morebtn">
+                    <span class="morebtn__text">Показати всі позиції</span>
+                    <img src="assets/icons/arrow_down.svg" alt="Стрілка вниз">
+                </button>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2 class="reviews__title">Відгуки</h2>
+                <div class="reviews__grid">
+                    <article class="review-card">
+                        <div class="review-card__rating" aria-label="Рейтинг 5 з 5">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                        </div>
+    
+    
+                        <p class="review-card__text">Капучино тут смачний, беру після танців. Намагалась знайти щось краще в місті — не вийшло. На відміну від колишнього, який думав що вийде. Персонал дуже привітній, а в баристи Нікіти руки золоті. Атмосфера приємна, і завжди грає хороша музика. Ходила, і буду продовжувати ходити в Green Garage. Дякую вам за смачну каву і настрій! </p>
+    
+                        <div class="review-card__user">
+                            <div class="review-card__avatar">
+                                <img src="assets/img/review1.png" alt="Вероніка">
+                            </div>
+                            <span class="review-card__name">Вероніка</span>
+                        </div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-card__rating" aria-label="Рейтинг 5 з 5">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                        </div>
+    
+    
+                        <p class="review-card__text">Лате тут стабільно смачне, а десерти завжди рятують настрій. Часто приходжу з братом — кожен працює над своїм. Мені подобається, що тут можна зібратись, спланувати день і доробити все, що відкладаєш тижнями. Не завжди легко рухатись вперед, але коли є місце, де тобі не заважають думати — це цінно.</p>
+    
+                        <div class="review-card__user">
+                            <div class="review-card__avatar">
+                                <img src="assets/img/review2.png" alt="Кіра">
+                            </div>
+                            <span class="review-card__name">Кіра</span>
+                        </div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-card__rating" aria-label="Рейтинг 5 з 5">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                            <img src="assets/icons/star.svg" alt="">
+                        </div>
+    
+    
+                        <p class="review-card__text">Був вчора тут на побаченні. В Green Garage є рідкісний для кав’ярень спокій — ніби місце дає трохи часу, щоб зрозуміти людину навпроти. Світло тепле, музика тихо на фоні, раф м’який і не поспішає з першого ковтка. Розмова тягнулась довше, ніж я очікував, і це було приємно. Після зустрічі залишилось відчуття м’якості дня.</p>
+    
+                        <div class="review-card__user">
+                            <div class="review-card__avatar">
+                                <img src="assets/img/review3.png" alt="Макс">
+                            </div>
+                            <span class="review-card__name">Макс</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <h2 class="footer__title">Контакти</h2>
+            
+            <div class="footer__contacts">
+                <div class="footer__item">
+                    <img src="assets/icons/location.svg" alt="Локація">
+                    <span class="footer__text">м. Українка, вул. Південна 2</span>
+                </div>
+                <div class="footer__item">
+                    <img src="assets/icons/Phone.svg" alt="Телефон">
+                    <span class="footer__text">(097) 724-97-62</span>
+                </div>                
+                <div class="footer__item">
+                    <img src="assets/icons/Instagram.svg" alt="Інстаграм">
+                    <span class="footer__text">@green_garage_ukrainka</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="js/scroll.js"></script>
+</body>
+</html>

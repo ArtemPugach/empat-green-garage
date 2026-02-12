@@ -1,0 +1,143 @@
+
+.event-hero {
+  padding: 64px 0 128px;
+  background: #373d20;
+}
+
+
+.event-hero__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+}
+
+.event-hero__content {
+  max-width: 558px;
+}
+
+.event-hero__title {
+  margin: 0;
+  margin-bottom: 32px;
+  font-family: "Fira Code", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  color: #eff1ed;
+}
+
+.event-hero__text {
+  margin: 0;
+  font-family: "Fira Code", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 130%;
+  color: #eff1ed;
+}
+
+.event-hero__card {
+  margin: 0;
+}
+
+.event-hero__img {
+  position: relative;
+}
+
+.event-hero__img img {
+  display: block; 
+}
+.event-hero__badge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #eff1ed;
+  padding: 16px 32px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+
+}
+
+.event-hero__date,
+.event-hero__time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-family: "Fira Code", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  color: #2b2d1f;
+}
+
+
+.event-details {
+  background: #373d20;
+  padding-bottom: 64px;
+}
+
+.event-details__box {
+  width: 100%;
+  box-sizing: border-box;   
+  margin: 0;              
+  background: #eff1ed;
+  color: #2b2d1f;
+  border-radius: 32px;
+  padding: 64px;
+}
+
+.event-details__section {
+  margin-bottom: 32px;
+}
+
+.event-details__title {
+  margin: 0;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  font-family: "Fira Code", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.event-details__text {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  margin: 0;
+  margin-bottom: 32px;
+}
+
+.event-details__list {
+  margin-bottom: 32px;
+  padding-left: 12px;
+  list-style: disc;
+}
+
+.event-details__list li{
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.event-details__divider {
+  border: 2px solid #2b2d1f;
+  margin-bottom: 32px;
+}
+
+.event-details__final {
+  margin: 0;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+}
