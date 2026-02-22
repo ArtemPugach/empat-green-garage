@@ -38,6 +38,7 @@ h3{
 .container{
   max-width: 1120px;
   margin: 0 auto;
+  padding: 0 32px; 
 }
 
 /* шапка */
@@ -50,6 +51,17 @@ h3{
   color: #373d20;
 }
 
+.burger_menu{
+  display: none;
+  cursor: pointer;
+}
+
+.header__phone_icon{
+  display: none;
+  cursor: pointer;
+  width: 26px;
+  height: 26px;
+}
 
 .header .container{
   display: flex;
@@ -125,6 +137,9 @@ h3{
 
 }
 
+.hero__image img{
+  border-radius: 64px;
+}
 
 
 .hero__btn {
@@ -142,7 +157,6 @@ h3{
 
 
 
-/* Хочу доробити ховер на кнопочку + змиінити картинки */
 
 
 /* Секція About */
@@ -159,6 +173,10 @@ h3{
   line-height: 150%;
   margin: 0;
   margin-top: 32px;
+}
+
+.about__image img{
+  border-radius: 64px;
 }
 
 /* Секція популярні напої */
@@ -180,7 +198,10 @@ h3{
   display: flex;
   gap: 32px;
   overflow-x: auto;
-  padding: 0 32px;
+
+  padding-left: calc((100vw - 1120px) / 2);
+  padding-right: calc((100vw - 1120px) / 2);
+
   scrollbar-width: none;
   cursor: grab;
 }
@@ -339,7 +360,7 @@ h3{
 
 .reviews__grid{
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 356px);
   gap: 24px;
 }
 
@@ -413,3 +434,278 @@ h3{
   font-size: 20px;
   line-height: 130%;
 }
+
+
+@media (max-width: 1150px){
+  .hero__quote{
+    display: none;
+  }
+  .hero__title{
+    margin-bottom: 32px;
+  }
+  .menu__grid {
+    grid-template-columns: repeat(3, 252px);
+    justify-content: space-evenly;
+    gap: 32px;
+  }
+  .hero__image img{
+    max-width: 450px;
+  }
+  .about__image img{
+    max-width: 450px;
+  }
+  .popular-drinks__scroller{
+    padding-left: max(32px, calc((100vw - 1120px) / 2));
+    padding-right: max(32px, calc((100vw - 1120px) / 2));
+  }
+  .reviews__grid{
+    grid-template-columns: repeat(2, 356px);
+    justify-content: center;
+    gap: 32px;
+    
+  }
+}
+
+@media (max-width: 1050px) {
+  .arrow__icon{
+    max-width: 150px;
+    height: 30px;
+  }
+  .footer__contacts{
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+  }
+  
+}
+
+@media (max-width: 930px){
+  .header__nav{
+    display: none;
+  }
+  .header__phone{
+    display: none;
+  }
+  .burger_menu{
+    display: block;
+    order: 1;
+  }
+  .header__logo{
+    order: 2;
+    margin-left: auto;
+    margin-right: 16px;
+  }
+  .header__phone_icon{
+    display: block;
+    order: 3;
+  }
+
+  .hero__image img{
+    max-width: 375px;
+  }
+  .about__image img{
+    max-width: 375px;
+  }
+  .menu__grid {
+    grid-template-columns: repeat(2, 252px);
+  }
+  .arrow__icon{
+    max-width: 130px;
+    height: 30px;
+  }
+}
+
+@media(max-width: 840px){
+  .two-col{
+    flex-direction: column-reverse;  
+  }
+
+  .hero__image,
+  .about__image{
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+
+  .hero__image img{
+    width: 100%;
+    max-width: none;
+    height: auto;
+    display: block;
+    border-radius: 0; 
+  }
+  .about .two-col{
+    flex-direction: column;
+  }
+
+  .about__image img{
+    width: 100%;
+    max-width: none;
+    height: auto;
+    display: block;
+    border-radius: 0; 
+  }
+  .menu__tabs{
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .menu__tabs::-webkit-scrollbar{
+    display: none;
+  }
+
+  .menu__tab{
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .reviews__grid{
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .reviews__grid::-webkit-scrollbar{
+    display: none;
+  }
+
+  .review-card{
+    flex: 0 0 300px;
+  }
+}
+
+@media (max-width: 570px){
+  .container{ 
+    padding: 0 16px; 
+  }
+  .hero__actions{
+    gap: 8px;
+  }
+  .menu__grid {
+    grid-template-columns: repeat(1, 252px);
+  }
+}
+
+@media (max-width: 375px){
+  .header{
+    padding: 19px;
+  }
+  .header__logo{
+    width: 21px;
+    height: 26px;
+  }
+  .hero, .about, .popular-drinks, .menu, .reviews,.footer{
+    padding: 32px 0;
+  }
+
+  .hero__title{
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .hero__text{
+    font-size: 16px;
+    line-height: 150%;
+  }
+  .hero__actions{
+    margin-top: 16px;
+  }
+  h2{
+    font-size: 24px;
+  }
+
+
+  .about__text {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+
+  .popular-drinks__title{
+    margin-bottom: 16px;
+  }
+
+  .drink-card img{
+    width: 250px;
+  }
+
+  .drink-card__name, .drink-card__price{
+    font-weight: 600;
+    font-size: 20px;
+  }
+
+  .menu__title{
+    margin-bottom: 16px;
+  }
+  .menu__tabs{
+    margin-bottom: 16px;
+  }
+
+  .menu-card__img{
+    margin-bottom: 8px;
+  }
+  .menu-card h3{
+    font-size: 20px;
+  }
+  .menu-card__desc{
+    margin: 8px 0;
+  }
+  .menu-card__inf{
+    font-size: 16px;
+  }
+  .menu-card__morebtn{
+    margin-top: 16px;
+  }
+
+  .reviews__title{
+    margin-bottom: 16px;
+  }
+  .review-card__text{
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .review-card{
+    padding: 16px;
+  }
+  .review-card{
+    flex: 0 0 270px;
+  }
+  .reviews__grid{
+    gap: 16px;
+  }
+  .review-card__user{
+    gap: 8px;
+  }
+  .review-card__rating{
+    gap: 8px;
+  }
+
+  .footer__location_icon, .footer__phone_icon, .footer__instagram_icon{
+
+    height: 20px;
+  }
+  .footer__text{
+    font-weight: 400;
+    font-size: 16px;
+  }
+  .footer__contacts{
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+    .popular-drinks__scroller {
+      padding-left: max(16px, calc((100vw - 1120px) / 2));
+      padding-right: max(16px, calc((100vw - 1120px) / 2));
+    }
+
+    .arrow__icon{
+      max-width: 70px;
+    }
+}
+
+
